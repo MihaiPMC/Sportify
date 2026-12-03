@@ -2,6 +2,8 @@
 
 Sportify manages a sports tournament. It provides pages for players, teams, games, and tournament fixtures. The web app uses Java 17, Spring Boot, Thymeleaf, and MySQL.
 
+![Sportify homepage with shortcuts for players, teams, and games](docs/home.webp)
+
 ## Run locally
 
 Install Java 17, Maven, and Docker Compose. From the repository root, enter the application directory, set local database passwords, and start MySQL.
