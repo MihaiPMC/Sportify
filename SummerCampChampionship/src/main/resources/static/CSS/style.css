@@ -73,19 +73,45 @@ body {
     text-align: center;
 }
 .images-container {
-    display: flex; /* Arrange images horizontally */
-    justify-content: center; /* Center the images horizontally */
-    align-items: center; /* Center the images vertically */
-    gap: 10px; /* Space between images */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 16px;
+}
+
+.image-link {
+    position: relative;
+    display: block;
+    width: clamp(180px, 25vw, 360px);
+    max-width: 100%;
+}
+
+.image-link:focus-visible {
+    outline: 3px solid #005b70;
+    outline-offset: 3px;
 }
 
 .image {
-    width: calc(25vw - 10px); /* Adjust the width as per your preference */
-    height: calc(50vh - 20px); /* Adjust the height as per your preference */
-    object-fit: cover; /* Maintain aspect ratio on resize */
-    transition: transform 0.3s ease-in-out; /* Smooth transition effect */
+    display: block;
+    width: 100%;
+    height: clamp(220px, 50vh, 480px);
+    object-fit: cover;
 }
 
-.image:hover {
-    transform: scale(1.1); /* Increase size on hover */
+.image-label {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.3rem;
+    background-color: #222;
+    color: #fff;
+    font-size: 1.125rem;
+}
+
+.image-link:hover .image-label,
+.image-link:focus-visible .image-label {
+    text-decoration: underline;
 }
